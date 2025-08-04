@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start test.html)",
+      "Bash(cmd /c start:*)",
+      "Bash(dir /s)",
+      "Bash(ls:*)",
+      "Bash(node:*)",
+      "Bash(python:*)",
+      "Bash(find:*)",
+      "Bash(echo:*)",
+      "Bash(grep:*)"
+    ],
+    "deny": []
+  }
+}
